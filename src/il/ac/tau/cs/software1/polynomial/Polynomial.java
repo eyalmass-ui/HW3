@@ -130,6 +130,6 @@ public class Polynomial {
 	 */
 	public boolean isExtrema(double x) {
 		Polynomial derivative = this.getFirstDerivation();
-		if(derivative.computePolynomial(x) == 0 && derivative.getFirstDerivation().computePolynomial(x) != 0) return true; return false;
+		return derivative.computePolynomial(x) == 0 && derivative.getFirstDerivation().computePolynomial(x) != 0 ;
 	}
 }
